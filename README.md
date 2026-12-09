@@ -1,8 +1,29 @@
-# Jesu Arock Sharon
+<h1 align="center">Jesu Arock Sharon J</h1>
 
-Software engineer focused on backend systems and applied AI. Based in Chennai, India. Former SDE intern on the Amazon Kindle Features team.
+<p align="center">
+  Software engineer focused on backend systems and applied AI. Based in Chennai, India.<br>
+  Former SDE intern on the Amazon Kindle Features team.
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/jesuarocksharon/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:jesuarocksharon@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
 I build retrieval-augmented generation systems, Python automation, and secure, well-tested backend services.
+
+## Tech stack
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS">
+  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform">
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco">
+  <img src="https://img.shields.io/badge/RAG-LLM%20Apps-444444?style=for-the-badge" alt="RAG and LLM applications">
+  <img src="https://img.shields.io/badge/Security-Nmap%20%7C%20OpenVAS%20%7C%20Nikto-444444?style=for-the-badge" alt="Nmap, OpenVAS, Nikto">
+</p>
 
 ## Featured projects
 
@@ -16,13 +37,6 @@ I build retrieval-augmented generation systems, Python automation, and secure, w
 - **Cybersecurity Intern, Shamgar Software Solutions**, Jan to Apr 2025: vulnerability assessments with Nmap, OpenVAS and Nikto, with CVSS scoring
 - **Virtual Intern, Cisco Networking Academy**, Aug to Nov 2024: network design (OSPF, VLAN, NAT, ACLs) and simulated penetration tests
 
-## Tech stack
-
-- **Languages:** Python
-- **AI:** retrieval-augmented generation, LLM applications
-- **Cloud and infrastructure:** AWS, Terraform, Linux administration
-- **Security and networking:** Nmap, OpenVAS, Nikto, network design
-
 ## Education and certifications
 
 - B.E. Computer Science, Sathyabama Institute of Science and Technology (2026)
@@ -31,22 +45,13 @@ I build retrieval-augmented generation systems, Python automation, and secure, w
 - RHCSA (Red Hat Certified System Administrator)
 - NPTEL Database Management Systems
 
+## Languages I use most
+
+<p>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arock32&layout=compact&hide_border=true&langs_count=5" alt="Top languages">
+</p>
+
 ## Contact
 
 - LinkedIn: https://www.linkedin.com/in/jesuarocksharon/
 - Email: jesuarocksharon@gmail.com
-
-<!--
-**Arock32/Arock32** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
