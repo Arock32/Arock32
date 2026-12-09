@@ -1,4 +1,4 @@
-<h1 align="center">Jesu Arock Sharon J</h1>
+<h1 align="center">Jesu Arock Sharon</h1>
 
 <p align="center">
   Software engineer focused on backend systems and applied AI. Based in Chennai, India.<br>
@@ -44,12 +44,6 @@ I build retrieval-augmented generation systems, Python automation, and secure, w
 - Cisco Cybersecurity Essentials
 - RHCSA (Red Hat Certified System Administrator)
 - NPTEL Database Management Systems
-
-## Languages I use most
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arock32&layout=compact&hide_border=true&langs_count=5" alt="Top languages">
-</p>
 
 ## Contact
 
